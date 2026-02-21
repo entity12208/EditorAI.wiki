@@ -12,3 +12,15 @@ Installing for any OS:
 6. Restart the game (Geode should prompt it).
 
 ![Manual Installation Button](https://github.com/user-attachments/assets/4d2d2195-5599-4500-acc3-5a40b4bd1375)
+
+
+## Installing Ollama
+
+1. Download Ollama from https://ollama.com/download
+2. Open your terminal and run `ollama pull entity12208/editorai:<model>`, where `<model>` is either `qwen` or `deepseek` (e.g. `ollama pull entity12208/editorai:qwen`)
+3. Run `ollama serve` in another terminal window. Keep this open and running.
+4. Open Geometry Dash
+5. Open the settings for the mod
+6. Set the first setting to `ollama` instead of `gemini` 
+7. Set the `ollama model` setting to the full name of the pulled model (e.g. `entity12208/editorai:qwen`)
+8. Done!
